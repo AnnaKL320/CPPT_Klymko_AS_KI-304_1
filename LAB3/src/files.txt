@@ -1,0 +1,8 @@
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\Battery.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\Camera.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\DigitalVideoCamera.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\DigitalVideoCameraDriver.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\Lens.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\Logger.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\Memory.java
+D:\VS code projects\Lab3KlymkoKI304\KI304KlymkoLab3\src\KI304\Klymko\Lab3\VideoRecordable.java

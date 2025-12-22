@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"KI304.Klymko.Lab6","l":"Book"},{"p":"KI304.Klymko.Lab6","l":"Box"},{"p":"KI304.Klymko.Lab6","l":"BoxDriver"},{"p":"KI304.Klymko.Lab6","l":"Magazine"}];updateSearchResults();
